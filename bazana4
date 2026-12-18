@@ -1,0 +1,38 @@
+#очистка и регистр
+t1 = '  Привет, Python  '
+clean = t1.strip()
+print(clean)
+#индексы и срезы
+t2 = 'программа'
+print(t2[:1])
+print(t2[-1:])
+print(t2[:3])
+print(t2[::-1])
+#разбиение и сборка
+t3 = 'Иванов Иван Иванович'
+parts = t3.split()
+result = ' | '.join(parts)
+print(result)
+#каталог товаров
+t4 = {'яблоко': 80, 'груша': 120}
+t4['слива'] = 150
+t4['яблоко']=90
+del t4['груша']
+print(t4, len(t4))
+#профиль студента
+t5 = {'name': 'Аня', 'group': 'ИВТ-21'}
+print(t5["name"])
+print(t5.get("age", "не указан"))
+print("group" in t5)
+#успешные результаты
+t6 = {'Аня': 85, 'Борис': 54, 'Вера': 91}
+for name, num in t6.items():
+    if num >= 60:
+        print(f"{name} — {num}")
+#частота слов
+t7 = 'москва казань москва'
+counts = {}
+for word in t7.split():
+    counts[word] = counts.get(word, 0) + 1
+for word, count in counts.items():
+    print(word, count)
